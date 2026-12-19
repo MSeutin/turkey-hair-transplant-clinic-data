@@ -30,10 +30,10 @@ say so.
 Current counts live inside each file under `counts`, so they can never disagree with the
 rows they describe. At the time of the last export:
 
-- **44** businesses checked
-- **36** clinics listed, plus **2** booking agencies labelled as agencies
-- **32** of 36 clinics name a physician on their own website
-- **7** of 36 clinics publish a price in writing; every other figure is labelled as our estimate
+- **45** businesses checked
+- **37** clinics listed, plus **2** booking agencies labelled as agencies
+- **34** of 37 clinics name a physician on their own website
+- **21** of 37 clinics publish a price in writing; every other figure is labelled as our estimate
 - **8** businesses checked and not listed
 
 ## Read this before you use it
